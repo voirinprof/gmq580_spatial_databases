@@ -1,0 +1,15 @@
+# Environnement Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Données (volumineuses ou sensibles)
+data/raw/
+data/*.db
+
+# Variables d'environnement
+.env
+
+# Fichiers systèmes
+.DS_Store

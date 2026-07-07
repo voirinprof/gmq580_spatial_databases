@@ -1,0 +1,31 @@
+# Paramètres centralisés — GMQ 580 Bases de données spatiales
+# Modifier ici, pas dans les scripts
+
+zone_etude: "Sherbrooke"
+crs_cible: "EPSG:32198"
+
+# SpatiaLite
+spatialite:
+  chemin_base: "data/projet_sherbrooke.db"
+
+# PostGIS (variables d'environnement dans .env)
+postgis:
+  hote: "localhost"
+  port: 5432
+  base: "gmq580"
+  utilisateur: "gmq580"
+  # mot de passe dans .env : POSTGIS_PASSWORD
+
+# MongoDB
+mongodb:
+  hote: "localhost"
+  port: 27017
+  base: "gmq580"
+  collection: "arrondissements"
+  # mot de passe dans .env : MONGO_PASSWORD
+
+# Données source (Sherbrooke)
+donnees:
+  arrondissements: "data/raw/arrondissements.gpkg"
+  segments_rue: "data/raw/SegmentRue.gpkg"
+  adresses: "data/raw/adresses.geojson"
